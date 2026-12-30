@@ -2265,7 +2265,8 @@ window.GAME={
       "RC01"
      ],
      "time": 6.5,
-     "hint": "이름이요! 걔 진짜 이름!"
+     "hint": "이름이요! 걔 진짜 이름!",
+     "carry": "괜찮아요, 제가 이을게요!"
     },
     {
      "row": 247,
@@ -2285,7 +2286,8 @@ window.GAME={
       "RC03"
      ],
      "time": 5.0,
-     "hint": "재한이가 그날 못 받은 거 있잖아요!"
+     "hint": "재한이가 그날 못 받은 거 있잖아요!",
+     "carry": "괜찮아요, 제가 이을게요!"
     },
     {
      "row": 250,
@@ -2307,24 +2309,25 @@ window.GAME={
       "RC05"
      ],
      "time": 4.4,
-     "hint": "게임기에 거꾸로 붙어 있던 거요!"
+     "hint": "게임기에 거꾸로 붙어 있던 거요!",
+     "carry": "괜찮아요, 제가 이을게요!"
     },
     {
-     "row": 253,
+     "row": 254,
      "img": "CUT26",
      "place": "영현의 집 거실",
      "type": "show",
      "text": "새림 클로즈업. 화면이 성스럽게 빛나고, 감고 있던 눈을 뜨며 환하게 웃는다"
     },
     {
-     "row": 254,
+     "row": 255,
      "img": "CUT28",
      "place": "영현의 집 거실",
      "type": "show",
      "text": "검은 먹이 벗겨져 제 얼굴을 찾은 악령이 흰 빛 속에서 재가 되어 흩어진다"
     },
     {
-     "row": 255,
+     "row": 256,
      "img": "CUT29",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2333,7 +2336,7 @@ window.GAME={
      "lid": "S19-022"
     },
     {
-     "row": 256,
+     "row": 257,
      "img": "CUT29",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2342,14 +2345,14 @@ window.GAME={
      "lid": "S19-023"
     },
     {
-     "row": 257,
+     "row": 258,
      "img": "CUT19",
      "place": "아파트 복도(어두움)",
      "type": "narr",
      "text": "새림이 복도의 항아리에 뚜껑을 덮는다."
     },
     {
-     "row": 258,
+     "row": 259,
      "img": "CUT19",
      "place": "아파트 복도(어두움)",
      "type": "line",
@@ -2358,21 +2361,21 @@ window.GAME={
      "lid": "S19-001"
     },
     {
-     "row": 259,
+     "row": 260,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "narr",
      "text": "아버지가 영현의 휴대폰을 끄고 김웅에게 건넨다."
     },
     {
-     "row": 260,
+     "row": 261,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "type": "narr",
      "text": "자정. 재한의 휴대폰이 울린다. 발신자, 영현."
     },
     {
-     "row": 261,
+     "row": 262,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2381,7 +2384,7 @@ window.GAME={
      "lid": "S19-002"
     },
     {
-     "row": 262,
+     "row": 263,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "type": "choice",
@@ -2392,7 +2395,7 @@ window.GAME={
      ]
     },
     {
-     "row": 264,
+     "row": 265,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "block": "선택 1",
@@ -2400,7 +2403,7 @@ window.GAME={
      "text": "벨은 딱 세 번 울리고 멎는다. 문자가 한 통 남는다. \"이제 안 받아도 돼.\""
     },
     {
-     "row": 265,
+     "row": 266,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "block": "선택 1",
@@ -2410,7 +2413,7 @@ window.GAME={
      "lid": "S19-005"
     },
     {
-     "row": 266,
+     "row": 267,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "block": "선택 2",
@@ -2420,7 +2423,7 @@ window.GAME={
      "lid": "S19-006"
     },
     {
-     "row": 267,
+     "row": 268,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "block": "선택 2",
@@ -2428,7 +2431,7 @@ window.GAME={
      "text": "대답 대신, 누군가 피식 웃는 소리. 전화가 끊긴다."
     },
     {
-     "row": 268,
+     "row": 269,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "block": "선택 2",
@@ -2438,7 +2441,7 @@ window.GAME={
      "lid": "S19-007"
     },
     {
-     "row": 269,
+     "row": 270,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2447,7 +2450,7 @@ window.GAME={
      "lid": "S19-008"
     },
     {
-     "row": 270,
+     "row": 271,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2456,7 +2459,7 @@ window.GAME={
      "lid": "S19-009"
     },
     {
-     "row": 271,
+     "row": 272,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2472,7 +2475,7 @@ window.GAME={
    "place": "김웅의 오피스텔",
    "steps": [
     {
-     "row": 272,
+     "row": 273,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -2481,7 +2484,7 @@ window.GAME={
      "lid": "S20-001"
     },
     {
-     "row": 273,
+     "row": 274,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -2490,7 +2493,7 @@ window.GAME={
      "lid": "S20-002"
     },
     {
-     "row": 274,
+     "row": 275,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "edit"
@@ -2503,7 +2506,7 @@ window.GAME={
    "place": "김웅의 오피스텔",
    "steps": [
     {
-     "row": 275,
+     "row": 276,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "upload"
@@ -2516,21 +2519,21 @@ window.GAME={
    "place": "김웅의 오피스텔",
    "steps": [
     {
-     "row": 276,
+     "row": 277,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "narr",
      "text": "조회수가 오르는 화면. 김웅은 담배를 물었다가, 불을 붙이지 않고 내려놓는다."
     },
     {
-     "row": 277,
+     "row": 278,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "narr",
      "text": "새림이 문가에 서서 들어오지 않는다."
     },
     {
-     "row": 278,
+     "row": 279,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -2539,7 +2542,7 @@ window.GAME={
      "lid": "S22-001"
     },
     {
-     "row": 279,
+     "row": 280,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -2548,7 +2551,7 @@ window.GAME={
      "lid": "S22-002"
     },
     {
-     "row": 280,
+     "row": 281,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -2557,7 +2560,7 @@ window.GAME={
      "lid": "S22-003"
     },
     {
-     "row": 281,
+     "row": 282,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -2566,21 +2569,21 @@ window.GAME={
      "lid": "S22-004"
     },
     {
-     "row": 282,
+     "row": 283,
      "img": "CUT21",
      "place": "김웅의 오피스텔",
      "type": "narr",
      "text": "꺼진 모니터에 김웅의 얼굴이 비친다. 그 뒤로, 꺾인 그림자 하나."
     },
     {
-     "row": 283,
+     "row": 284,
      "img": "UI01",
      "place": "김웅의 오피스텔",
      "type": "narr",
      "text": "새 메일 1통. 제목: 아이가 밤마다 같은 노래를 불러요."
     },
     {
-     "row": 284,
+     "row": 285,
      "img": "UI01",
      "place": "김웅의 오피스텔",
      "type": "result"
