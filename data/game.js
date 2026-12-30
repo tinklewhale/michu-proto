@@ -149,6 +149,14 @@ window.GAME={
    "name": "모니터에 비친 그림자",
    "file": "CUT21"
   },
+  "CUT22": {
+   "name": "새림의 시점 1 (정면의 김웅)",
+   "file": "CUT22"
+  },
+  "CUT23": {
+   "name": "새림의 시점 2 (형체를 갖춘 영)",
+   "file": "CUT23"
+  },
   "BG01": {
    "name": "아파트 복도 (아침)",
    "file": "BG01"
@@ -684,34 +692,41 @@ window.GAME={
     },
     {
      "row": 61,
-     "img": "BG01",
+     "img": "CUT22",
      "place": "아파트 복도 (아침)",
      "type": "narr",
      "text": "하지만 치지직 거리는 시야와 아지랑이처럼 보이다 마는 형상."
     },
     {
      "row": 62,
+     "img": "CUT23",
+     "place": "아파트 복도 (아침)",
+     "type": "show",
+     "text": "새림의 시점. 화면이 살짝 확대되며 번쩍이고, 프레임 가장자리로 피가 흘러내리고, 화면이 흔들리면서 아지랑이가 사지가 꺾인 형체를 갖춘다"
+    },
+    {
+     "row": 63,
      "img": "CUT09",
      "place": "아파트 복도 (아침)",
      "type": "narr",
      "text": "새림은 주먹을 부들부들떨며 도망치듯 자리를 떠난다."
     },
     {
-     "row": 63,
+     "row": 64,
      "img": "CUT10",
      "place": "아파트 복도 (아침)",
      "type": "show",
      "text": "돌아서 멀어지는 새림의 모습 1 (뒤를 도는 모습)"
     },
     {
-     "row": 64,
+     "row": 65,
      "img": "CUT11",
      "place": "아파트 복도 (아침)",
      "type": "show",
      "text": "멀어지는 새림의 뒷모습 2"
     },
     {
-     "row": 65,
+     "row": 66,
      "img": "CUT12",
      "place": "아파트 복도 (아침)",
      "type": "show",
@@ -725,14 +740,14 @@ window.GAME={
    "place": "아파트 주차장",
    "steps": [
     {
-     "row": 66,
+     "row": 67,
      "img": "CUT13",
      "place": "아파트 주차장",
      "type": "narr",
      "text": "아파트 1층 야외 주차장으로 나와서 멀어지는 새림과 그녀의 뒷모습을 보는 아라와 현성"
     },
     {
-     "row": 67,
+     "row": 68,
      "img": "",
      "place": "검은 화면",
      "type": "black",
@@ -746,28 +761,28 @@ window.GAME={
    "place": "아파트 복도 (해질녘)",
    "steps": [
     {
-     "row": 68,
+     "row": 69,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "narr",
      "text": "해질녘"
     },
     {
-     "row": 69,
+     "row": 70,
      "img": "CUT14",
      "place": "아파트 복도 (해질녘)",
      "type": "narr",
      "text": "사연자 재한이 하교하면서 아파트 복도로 들어온다. 고개를 숙이고 터덜터덜."
     },
     {
-     "row": 70,
+     "row": 71,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "narr",
      "text": "김웅은 고딩을 보며"
     },
     {
-     "row": 71,
+     "row": 72,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "line",
@@ -776,21 +791,21 @@ window.GAME={
      "lid": "S05-001"
     },
     {
-     "row": 72,
+     "row": 73,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "narr",
      "text": "고개를 드는 재한"
     },
     {
-     "row": 73,
+     "row": 74,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "narr",
      "text": "그 뒤로 무당 소녀가 빼꼼 모습이 드러난다."
     },
     {
-     "row": 74,
+     "row": 75,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "line",
@@ -799,21 +814,21 @@ window.GAME={
      "lid": "S05-002"
     },
     {
-     "row": 75,
+     "row": 76,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "narr",
      "text": "무언가 찔린듯 말하는 새림."
     },
     {
-     "row": 76,
+     "row": 77,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "narr",
      "text": "김웅은 그런 새림을 흘긋 보고는 만다."
     },
     {
-     "row": 77,
+     "row": 78,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "narr",
@@ -827,14 +842,14 @@ window.GAME={
    "place": "재한의 집 거실",
    "steps": [
     {
-     "row": 78,
+     "row": 79,
      "img": "BG03",
      "place": "재한의 집 거실",
      "type": "narr",
      "text": "아침과는 다르게 조금 진정한 아주머니."
     },
     {
-     "row": 79,
+     "row": 80,
      "img": "BG03",
      "place": "재한의 집 거실",
      "type": "line",
@@ -843,14 +858,14 @@ window.GAME={
      "lid": "S06-001"
     },
     {
-     "row": 80,
+     "row": 81,
      "img": "BG03",
      "place": "재한의 집 거실",
      "type": "narr",
      "text": "아주머니의 말에 머쓱해하는 재한"
     },
     {
-     "row": 81,
+     "row": 82,
      "img": "BG03",
      "place": "재한의 집 거실",
      "type": "line",
@@ -859,7 +874,7 @@ window.GAME={
      "lid": "S06-002"
     },
     {
-     "row": 82,
+     "row": 83,
      "img": "BG03",
      "place": "재한의 집 거실",
      "type": "line",
@@ -868,14 +883,14 @@ window.GAME={
      "lid": "S06-003"
     },
     {
-     "row": 83,
+     "row": 84,
      "img": "BG03",
      "place": "재한의 집 거실",
      "type": "narr",
      "text": "재한을 째려보지만 어딘가 걱정스러워하는 재한의 엄마."
     },
     {
-     "row": 84,
+     "row": 85,
      "img": "BG03",
      "place": "재한의 집 거실",
      "type": "narr",
@@ -889,7 +904,7 @@ window.GAME={
    "place": "재한의 방",
    "steps": [
     {
-     "row": 85,
+     "row": 86,
      "img": "BG04",
      "place": "재한의 방",
      "type": "line",
@@ -898,7 +913,7 @@ window.GAME={
      "lid": "S07-001"
     },
     {
-     "row": 86,
+     "row": 87,
      "img": "BG04",
      "place": "재한의 방",
      "type": "line",
@@ -907,28 +922,28 @@ window.GAME={
      "lid": "S07-002"
     },
     {
-     "row": 87,
+     "row": 88,
      "img": "BG04",
      "place": "재한의 방",
      "type": "narr",
      "text": "침울해하는 재한과 그의 등을 토닥이는 새림."
     },
     {
-     "row": 88,
+     "row": 89,
      "img": "CUT15",
      "place": "재한의 방",
      "type": "narr",
      "text": "자초지종을 설명하는 재한"
     },
     {
-     "row": 89,
+     "row": 90,
      "img": "CUT16",
      "place": "재한의 방",
      "type": "narr",
      "text": "자정에 울리는 핸드폰과, 발신자 표시를 찍은 영상을 보여주는 재한"
     },
     {
-     "row": 90,
+     "row": 91,
      "img": "CUT16",
      "place": "재한의 방",
      "type": "line",
@@ -937,7 +952,7 @@ window.GAME={
      "lid": "S07-003"
     },
     {
-     "row": 91,
+     "row": 92,
      "img": "BG04",
      "place": "재한의 방",
      "type": "line",
@@ -946,7 +961,7 @@ window.GAME={
      "lid": "S07-004"
     },
     {
-     "row": 92,
+     "row": 93,
      "img": "BG04",
      "place": "재한의 방",
      "type": "line",
@@ -955,7 +970,7 @@ window.GAME={
      "lid": "S07-005"
     },
     {
-     "row": 93,
+     "row": 94,
      "img": "BG04",
      "place": "재한의 방",
      "type": "line",
@@ -971,21 +986,21 @@ window.GAME={
    "place": "아파트 주차장",
    "steps": [
     {
-     "row": 94,
+     "row": 95,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "narr",
      "text": "약속을 정한 뒤 아파트를 나서는 김웅과 새림"
     },
     {
-     "row": 95,
+     "row": 96,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "narr",
      "text": "쭈뼛거리는 새림과 다가오는 아라, 현성"
     },
     {
-     "row": 96,
+     "row": 97,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -994,7 +1009,7 @@ window.GAME={
      "lid": "S08-001"
     },
     {
-     "row": 97,
+     "row": 98,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1003,7 +1018,7 @@ window.GAME={
      "lid": "S08-002"
     },
     {
-     "row": 98,
+     "row": 99,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1012,7 +1027,7 @@ window.GAME={
      "lid": "S08-003"
     },
     {
-     "row": 99,
+     "row": 100,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1021,14 +1036,14 @@ window.GAME={
      "lid": "S08-004"
     },
     {
-     "row": 100,
+     "row": 101,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "narr",
      "text": "현성이 폰으로 인스타를 보여주며"
     },
     {
-     "row": 101,
+     "row": 102,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1037,14 +1052,14 @@ window.GAME={
      "lid": "S08-005"
     },
     {
-     "row": 102,
+     "row": 103,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "narr",
      "text": "새림이 빨개진 얼굴로"
     },
     {
-     "row": 103,
+     "row": 104,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1053,21 +1068,21 @@ window.GAME={
      "lid": "S08-006"
     },
     {
-     "row": 104,
+     "row": 105,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "narr",
      "text": "김웅이 진짜냐는듯이 현성을 힐끔 봄"
     },
     {
-     "row": 105,
+     "row": 106,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "narr",
      "text": "현성이 귓속말로"
     },
     {
-     "row": 106,
+     "row": 107,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1076,7 +1091,7 @@ window.GAME={
      "lid": "S08-007"
     },
     {
-     "row": 107,
+     "row": 108,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1085,7 +1100,7 @@ window.GAME={
      "lid": "S08-008"
     },
     {
-     "row": 108,
+     "row": 109,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1094,7 +1109,7 @@ window.GAME={
      "lid": "S08-009"
     },
     {
-     "row": 109,
+     "row": 110,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1103,14 +1118,14 @@ window.GAME={
      "lid": "S08-010"
     },
     {
-     "row": 110,
+     "row": 111,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "narr",
      "text": "어깨를 으쓱 하는 김웅"
     },
     {
-     "row": 111,
+     "row": 112,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1119,7 +1134,7 @@ window.GAME={
      "lid": "S08-011"
     },
     {
-     "row": 112,
+     "row": 113,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1128,7 +1143,7 @@ window.GAME={
      "lid": "S08-012"
     },
     {
-     "row": 113,
+     "row": 114,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1137,14 +1152,14 @@ window.GAME={
      "lid": "S08-013"
     },
     {
-     "row": 114,
+     "row": 115,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "narr",
      "text": "발끈하는 새림"
     },
     {
-     "row": 115,
+     "row": 116,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1153,14 +1168,14 @@ window.GAME={
      "lid": "S08-014"
     },
     {
-     "row": 116,
+     "row": 117,
      "img": "",
      "place": "검은 화면",
      "type": "black",
      "text": ""
     },
     {
-     "row": 117,
+     "row": 118,
      "img": "",
      "place": "검은 화면",
      "type": "black",
@@ -1174,7 +1189,7 @@ window.GAME={
    "place": "김웅의 오피스텔",
    "steps": [
     {
-     "row": 118,
+     "row": 119,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -1183,7 +1198,7 @@ window.GAME={
      "lid": "S09-001"
     },
     {
-     "row": 119,
+     "row": 120,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -1192,7 +1207,7 @@ window.GAME={
      "lid": "S09-002"
     },
     {
-     "row": 120,
+     "row": 121,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -1201,14 +1216,14 @@ window.GAME={
      "lid": "S09-003"
     },
     {
-     "row": 121,
+     "row": 122,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "intro",
      "who": "서현성"
     },
     {
-     "row": 122,
+     "row": 123,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -1217,14 +1232,14 @@ window.GAME={
      "lid": "S09-004"
     },
     {
-     "row": 123,
+     "row": 124,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "intro",
      "who": "서아라"
     },
     {
-     "row": 124,
+     "row": 125,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "party",
@@ -1234,7 +1249,7 @@ window.GAME={
      ]
     },
     {
-     "row": 126,
+     "row": 127,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "block": "서현성 선택",
@@ -1244,7 +1259,7 @@ window.GAME={
      "lid": "S09-005"
     },
     {
-     "row": 128,
+     "row": 129,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "block": "서아라 선택",
@@ -1254,7 +1269,7 @@ window.GAME={
      "lid": "S09-006"
     },
     {
-     "row": 129,
+     "row": 130,
      "img": "",
      "place": "검은 화면",
      "type": "line",
@@ -1270,14 +1285,14 @@ window.GAME={
    "place": "아파트 복도(어두움)",
    "steps": [
     {
-     "row": 130,
+     "row": 131,
      "img": "BG07",
      "place": "아파트 복도(어두움)",
      "type": "narr",
      "text": "자정"
     },
     {
-     "row": 131,
+     "row": 132,
      "img": "BG04",
      "place": "재한의 방",
      "type": "narr",
@@ -1291,7 +1306,7 @@ window.GAME={
    "place": "재한의 방",
    "steps": [
     {
-     "row": 132,
+     "row": 133,
      "img": "BG04",
      "place": "재한의 방",
      "type": "invest",
@@ -1394,21 +1409,21 @@ window.GAME={
    "place": "재한의 방",
    "steps": [
     {
-     "row": 150,
+     "row": 151,
      "img": "CUT17",
      "place": "재한의 방",
      "type": "narr",
      "text": "23시 59분. 김웅이 카메라를 책상 위 휴대폰에 맞춘다."
     },
     {
-     "row": 151,
+     "row": 152,
      "img": "CUT17",
      "place": "재한의 방",
      "type": "narr",
      "text": "00시 00분. 휴대폰이 울린다. 발신자, 영현."
     },
     {
-     "row": 152,
+     "row": 153,
      "img": "CUT17",
      "place": "재한의 방",
      "type": "line",
@@ -1417,7 +1432,7 @@ window.GAME={
      "lid": "S12-001"
     },
     {
-     "row": 153,
+     "row": 154,
      "img": "CUT17",
      "place": "재한의 방",
      "type": "line",
@@ -1426,7 +1441,7 @@ window.GAME={
      "lid": "S12-002"
     },
     {
-     "row": 154,
+     "row": 155,
      "img": "CUT17",
      "place": "재한의 방",
      "type": "line",
@@ -1435,7 +1450,7 @@ window.GAME={
      "lid": "S12-003"
     },
     {
-     "row": 155,
+     "row": 156,
      "img": "CUT17",
      "place": "재한의 방",
      "type": "choice",
@@ -1446,7 +1461,7 @@ window.GAME={
      ]
     },
     {
-     "row": 157,
+     "row": 158,
      "img": "CUT17",
      "place": "재한의 방",
      "block": "선택 1",
@@ -1456,7 +1471,7 @@ window.GAME={
      "lid": "S12-006"
     },
     {
-     "row": 158,
+     "row": 159,
      "img": "CUT17",
      "place": "재한의 방",
      "block": "선택 1",
@@ -1464,7 +1479,7 @@ window.GAME={
      "text": "숨소리가 멎는다. 상대가 당황한 것처럼."
     },
     {
-     "row": 159,
+     "row": 160,
      "img": "CUT17",
      "place": "재한의 방",
      "block": "선택 1",
@@ -1474,7 +1489,7 @@ window.GAME={
      "lid": "S12-007"
     },
     {
-     "row": 160,
+     "row": 161,
      "img": "CUT17",
      "place": "재한의 방",
      "block": "선택 2",
@@ -1484,7 +1499,7 @@ window.GAME={
      "lid": "S12-008"
     },
     {
-     "row": 161,
+     "row": 162,
      "img": "CUT17",
      "place": "재한의 방",
      "block": "선택 2",
@@ -1492,7 +1507,7 @@ window.GAME={
      "text": "숨소리가 떨린다. 우는 소리처럼 들린다."
     },
     {
-     "row": 162,
+     "row": 163,
      "img": "CUT17",
      "place": "재한의 방",
      "block": "선택 2",
@@ -1502,7 +1517,7 @@ window.GAME={
      "lid": "S12-009"
     },
     {
-     "row": 163,
+     "row": 164,
      "img": "CUT17",
      "place": "재한의 방",
      "give": "C05",
@@ -1510,14 +1525,14 @@ window.GAME={
      "text": "숨소리 너머로 작은 안내음이 지나간다. \"칠 층입니다. 문이 열립니다.\""
     },
     {
-     "row": 164,
+     "row": 165,
      "img": "CUT17",
      "place": "재한의 방",
      "type": "narr",
      "text": "전화가 끊긴다."
     },
     {
-     "row": 165,
+     "row": 166,
      "img": "CUT17",
      "place": "재한의 방",
      "type": "line",
@@ -1526,7 +1541,7 @@ window.GAME={
      "lid": "S12-010"
     },
     {
-     "row": 166,
+     "row": 167,
      "img": "CUT17",
      "place": "재한의 방",
      "type": "line",
@@ -1535,7 +1550,7 @@ window.GAME={
      "lid": "S12-011"
     },
     {
-     "row": 167,
+     "row": 168,
      "img": "CUT17",
      "place": "재한의 방",
      "type": "line",
@@ -1551,14 +1566,14 @@ window.GAME={
    "place": "재한의 방",
    "steps": [
     {
-     "row": 168,
+     "row": 169,
      "img": "BG04",
      "place": "재한의 방",
      "type": "narr",
      "text": "복도로 나서기 전, 누구와 갈지 다시 고른다."
     },
     {
-     "row": 169,
+     "row": 170,
      "img": "BG04",
      "place": "재한의 방",
      "type": "line",
@@ -1567,14 +1582,14 @@ window.GAME={
      "lid": "S13-001"
     },
     {
-     "row": 170,
+     "row": 171,
      "img": "BG04",
      "place": "재한의 방",
      "type": "intro",
      "who": "새림"
     },
     {
-     "row": 171,
+     "row": 172,
      "img": "BG04",
      "place": "재한의 방",
      "type": "party",
@@ -1585,7 +1600,7 @@ window.GAME={
      ]
     },
     {
-     "row": 172,
+     "row": 173,
      "img": "BG04",
      "place": "재한의 방",
      "block": "서현성 선택",
@@ -1594,7 +1609,7 @@ window.GAME={
      "text": "복도는 제가 보죠. 이런 데가 원래 흘린 게 많아요."
     },
     {
-     "row": 173,
+     "row": 174,
      "img": "BG04",
      "place": "재한의 방",
      "block": "서아라 선택",
@@ -1603,7 +1618,7 @@ window.GAME={
      "text": "아직 안 주무시는 분이 계시네요. 재한이 어머니요."
     },
     {
-     "row": 174,
+     "row": 175,
      "img": "BG04",
      "place": "재한의 방",
      "block": "새림 선택",
@@ -1619,7 +1634,7 @@ window.GAME={
    "place": "아파트 복도와 재한의 집 거실",
    "steps": [
     {
-     "row": 175,
+     "row": 176,
      "img": "BG04",
      "place": "아파트 복도와 재한의 집 거실",
      "type": "invest",
@@ -1694,14 +1709,14 @@ window.GAME={
    "place": "아파트 주차장",
    "steps": [
     {
-     "row": 186,
+     "row": 187,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "narr",
      "text": "새벽 한 시. 주차장에 네 사람이 모인다."
     },
     {
-     "row": 187,
+     "row": 188,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1710,7 +1725,7 @@ window.GAME={
      "lid": "S15-001"
     },
     {
-     "row": 188,
+     "row": 189,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1719,7 +1734,7 @@ window.GAME={
      "lid": "S15-002"
     },
     {
-     "row": 189,
+     "row": 190,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1728,7 +1743,7 @@ window.GAME={
      "lid": "S15-003"
     },
     {
-     "row": 190,
+     "row": 191,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1737,7 +1752,7 @@ window.GAME={
      "lid": "S15-004"
     },
     {
-     "row": 191,
+     "row": 192,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1746,7 +1761,7 @@ window.GAME={
      "lid": "S15-005"
     },
     {
-     "row": 192,
+     "row": 193,
      "img": "BG05",
      "place": "아파트 주차장",
      "type": "line",
@@ -1755,7 +1770,7 @@ window.GAME={
      "lid": "S15-006"
     },
     {
-     "row": 193,
+     "row": 194,
      "img": "",
      "place": "검은 화면",
      "type": "black",
@@ -1769,14 +1784,14 @@ window.GAME={
    "place": "아파트 복도 (해질녘)",
    "steps": [
     {
-     "row": 194,
+     "row": 195,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "narr",
      "text": "복도 끝 집 앞. 김웅이 초인종을 누른다."
     },
     {
-     "row": 195,
+     "row": 196,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "line",
@@ -1785,7 +1800,7 @@ window.GAME={
      "lid": "S16-001"
     },
     {
-     "row": 196,
+     "row": 197,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "line",
@@ -1794,7 +1809,7 @@ window.GAME={
      "lid": "S16-002"
     },
     {
-     "row": 197,
+     "row": 198,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "line",
@@ -1803,14 +1818,14 @@ window.GAME={
      "lid": "S16-003"
     },
     {
-     "row": 198,
+     "row": 199,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "narr",
      "text": "그는 김웅의 어깨 너머로 재한을 찾는다."
     },
     {
-     "row": 199,
+     "row": 200,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "type": "party",
@@ -1821,7 +1836,7 @@ window.GAME={
      ]
     },
     {
-     "row": 200,
+     "row": 201,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "block": "서현성 선택",
@@ -1830,7 +1845,7 @@ window.GAME={
      "text": "저 눈 감고도 찾습니다. 아니, 뜨고 찾을게요."
     },
     {
-     "row": 201,
+     "row": 202,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "block": "서아라 선택",
@@ -1839,7 +1854,7 @@ window.GAME={
      "text": "저분 옆에는 제가 앉을게요. 혼자 오래 계신 분이에요."
     },
     {
-     "row": 202,
+     "row": 203,
      "img": "BG02",
      "place": "아파트 복도 (해질녘)",
      "block": "새림 선택",
@@ -1855,7 +1870,7 @@ window.GAME={
    "place": "영현의 집",
    "steps": [
     {
-     "row": 203,
+     "row": 204,
      "img": "BG02",
      "place": "영현의 집",
      "type": "invest",
@@ -1953,14 +1968,14 @@ window.GAME={
    "place": "영현의 집 거실",
    "steps": [
     {
-     "row": 216,
+     "row": 217,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "narr",
      "text": "밤 11시 50분. 재한까지 모두 거실에 모인다."
     },
     {
-     "row": 217,
+     "row": 218,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "line",
@@ -1969,7 +1984,7 @@ window.GAME={
      "lid": "S18-001"
     },
     {
-     "row": 218,
+     "row": 219,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "line",
@@ -1978,7 +1993,7 @@ window.GAME={
      "lid": "S18-002"
     },
     {
-     "row": 219,
+     "row": 220,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "present",
@@ -1990,7 +2005,7 @@ window.GAME={
      ]
     },
     {
-     "row": 220,
+     "row": 221,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "block": "정답 1",
@@ -2000,7 +2015,7 @@ window.GAME={
      "lid": "S18-003"
     },
     {
-     "row": 221,
+     "row": 222,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "block": "오답 1",
@@ -2010,7 +2025,7 @@ window.GAME={
      "lid": "S18-004"
     },
     {
-     "row": 222,
+     "row": 223,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2019,7 +2034,7 @@ window.GAME={
      "lid": "S18-005"
     },
     {
-     "row": 223,
+     "row": 224,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "present",
@@ -2031,7 +2046,7 @@ window.GAME={
      ]
     },
     {
-     "row": 224,
+     "row": 225,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "block": "정답 2",
@@ -2041,7 +2056,7 @@ window.GAME={
      "lid": "S18-006"
     },
     {
-     "row": 225,
+     "row": 226,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "block": "오답 2",
@@ -2051,7 +2066,7 @@ window.GAME={
      "lid": "S18-007"
     },
     {
-     "row": 226,
+     "row": 227,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2060,7 +2075,7 @@ window.GAME={
      "lid": "S18-008"
     },
     {
-     "row": 227,
+     "row": 228,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "present",
@@ -2072,7 +2087,7 @@ window.GAME={
      ]
     },
     {
-     "row": 228,
+     "row": 229,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "block": "정답 3",
@@ -2082,7 +2097,7 @@ window.GAME={
      "lid": "S18-009"
     },
     {
-     "row": 229,
+     "row": 230,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "block": "오답 3",
@@ -2092,14 +2107,14 @@ window.GAME={
      "lid": "S18-010"
     },
     {
-     "row": 230,
+     "row": 231,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "narr",
      "text": "아버지가 무너지듯 고개를 숙인다."
     },
     {
-     "row": 231,
+     "row": 232,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2108,7 +2123,7 @@ window.GAME={
      "lid": "S18-011"
     },
     {
-     "row": 232,
+     "row": 233,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "choice",
@@ -2119,7 +2134,7 @@ window.GAME={
      ]
     },
     {
-     "row": 234,
+     "row": 235,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "block": "선택 1",
@@ -2129,7 +2144,7 @@ window.GAME={
      "lid": "S18-014"
     },
     {
-     "row": 235,
+     "row": 236,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "block": "선택 1",
@@ -2139,7 +2154,7 @@ window.GAME={
      "lid": "S18-015"
     },
     {
-     "row": 236,
+     "row": 237,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "block": "선택 2",
@@ -2149,7 +2164,7 @@ window.GAME={
      "lid": "S18-016"
     },
     {
-     "row": 237,
+     "row": 238,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "block": "선택 2",
@@ -2166,14 +2181,14 @@ window.GAME={
    "place": "아파트 복도(어두움)",
    "steps": [
     {
-     "row": 238,
+     "row": 239,
      "img": "CUT19",
      "place": "아파트 복도(어두움)",
      "type": "narr",
      "text": "새림이 복도의 항아리에 뚜껑을 덮는다."
     },
     {
-     "row": 239,
+     "row": 240,
      "img": "CUT19",
      "place": "아파트 복도(어두움)",
      "type": "line",
@@ -2182,21 +2197,21 @@ window.GAME={
      "lid": "S19-001"
     },
     {
-     "row": 240,
+     "row": 241,
      "img": "CUT18",
      "place": "영현의 집 거실",
      "type": "narr",
      "text": "아버지가 영현의 휴대폰을 끄고 김웅에게 건넨다."
     },
     {
-     "row": 241,
+     "row": 242,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "type": "narr",
      "text": "자정. 재한의 휴대폰이 울린다. 발신자, 영현."
     },
     {
-     "row": 242,
+     "row": 243,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2205,7 +2220,7 @@ window.GAME={
      "lid": "S19-002"
     },
     {
-     "row": 243,
+     "row": 244,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "type": "choice",
@@ -2216,7 +2231,7 @@ window.GAME={
      ]
     },
     {
-     "row": 245,
+     "row": 246,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "block": "선택 1",
@@ -2224,7 +2239,7 @@ window.GAME={
      "text": "벨은 딱 세 번 울리고 멎는다. 문자가 한 통 남는다. \"이제 안 받아도 돼.\""
     },
     {
-     "row": 246,
+     "row": 247,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "block": "선택 1",
@@ -2234,7 +2249,7 @@ window.GAME={
      "lid": "S19-005"
     },
     {
-     "row": 247,
+     "row": 248,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "block": "선택 2",
@@ -2244,7 +2259,7 @@ window.GAME={
      "lid": "S19-006"
     },
     {
-     "row": 248,
+     "row": 249,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "block": "선택 2",
@@ -2252,7 +2267,7 @@ window.GAME={
      "text": "대답 대신, 누군가 피식 웃는 소리. 전화가 끊긴다."
     },
     {
-     "row": 249,
+     "row": 250,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "block": "선택 2",
@@ -2262,7 +2277,7 @@ window.GAME={
      "lid": "S19-007"
     },
     {
-     "row": 250,
+     "row": 251,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2271,7 +2286,7 @@ window.GAME={
      "lid": "S19-008"
     },
     {
-     "row": 251,
+     "row": 252,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2280,7 +2295,7 @@ window.GAME={
      "lid": "S19-009"
     },
     {
-     "row": 252,
+     "row": 253,
      "img": "CUT20",
      "place": "영현의 집 거실",
      "type": "line",
@@ -2296,7 +2311,7 @@ window.GAME={
    "place": "김웅의 오피스텔",
    "steps": [
     {
-     "row": 253,
+     "row": 254,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -2305,7 +2320,7 @@ window.GAME={
      "lid": "S20-001"
     },
     {
-     "row": 254,
+     "row": 255,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -2314,7 +2329,7 @@ window.GAME={
      "lid": "S20-002"
     },
     {
-     "row": 255,
+     "row": 256,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "edit"
@@ -2327,7 +2342,7 @@ window.GAME={
    "place": "김웅의 오피스텔",
    "steps": [
     {
-     "row": 256,
+     "row": 257,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "upload"
@@ -2340,21 +2355,21 @@ window.GAME={
    "place": "김웅의 오피스텔",
    "steps": [
     {
-     "row": 257,
+     "row": 258,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "narr",
      "text": "조회수가 오르는 화면. 김웅은 담배를 물었다가, 불을 붙이지 않고 내려놓는다."
     },
     {
-     "row": 258,
+     "row": 259,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "narr",
      "text": "새림이 문가에 서서 들어오지 않는다."
     },
     {
-     "row": 259,
+     "row": 260,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -2363,7 +2378,7 @@ window.GAME={
      "lid": "S22-001"
     },
     {
-     "row": 260,
+     "row": 261,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -2372,7 +2387,7 @@ window.GAME={
      "lid": "S22-002"
     },
     {
-     "row": 261,
+     "row": 262,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -2381,7 +2396,7 @@ window.GAME={
      "lid": "S22-003"
     },
     {
-     "row": 262,
+     "row": 263,
      "img": "BG06",
      "place": "김웅의 오피스텔",
      "type": "line",
@@ -2390,21 +2405,21 @@ window.GAME={
      "lid": "S22-004"
     },
     {
-     "row": 263,
+     "row": 264,
      "img": "CUT21",
      "place": "김웅의 오피스텔",
      "type": "narr",
      "text": "꺼진 모니터에 김웅의 얼굴이 비친다. 그 뒤로, 꺾인 그림자 하나."
     },
     {
-     "row": 264,
+     "row": 265,
      "img": "UI01",
      "place": "김웅의 오피스텔",
      "type": "narr",
      "text": "새 메일 1통. 제목: 아이가 밤마다 같은 노래를 불러요."
     },
     {
-     "row": 265,
+     "row": 266,
      "img": "UI01",
      "place": "김웅의 오피스텔",
      "type": "result"
