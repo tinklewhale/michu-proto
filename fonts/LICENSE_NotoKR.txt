@@ -1,0 +1,4 @@
+MichuSans-*.ttf, MichuSerif-*.ttf are renamed static subsets of Noto Sans KR and Noto Serif KR
+(Copyright 2014-2021 Adobe, https://www.adobe.com/), made for this project.
+
+Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
